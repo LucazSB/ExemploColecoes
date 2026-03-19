@@ -1,0 +1,14 @@
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\bin\Debug\net10.0\ExemploColecoes.exe
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\bin\Debug\net10.0\ExemploColecoes.deps.json
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\bin\Debug\net10.0\ExemploColecoes.runtimeconfig.json
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\bin\Debug\net10.0\ExemploColecoes.dll
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\bin\Debug\net10.0\ExemploColecoes.pdb
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\obj\Debug\net10.0\ExemploColecoes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\obj\Debug\net10.0\ExemploColecoes.AssemblyInfoInputs.cache
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\obj\Debug\net10.0\ExemploColecoes.AssemblyInfo.cs
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\obj\Debug\net10.0\ExemploColecoes.csproj.CoreCompileInputs.cache
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\obj\Debug\net10.0\ExemploColecoes.dll
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\obj\Debug\net10.0\refint\ExemploColecoes.dll
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\obj\Debug\net10.0\ExemploColecoes.pdb
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\obj\Debug\net10.0\ExemploColecoes.genruntimeconfig.cache
+C:\Users\LucasSB\Desktop\Exemplos_DOT_NET\ExemploColecoes\obj\Debug\net10.0\ref\ExemploColecoes.dll
